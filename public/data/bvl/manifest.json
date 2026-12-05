@@ -2,21 +2,21 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "version": "1.0.0",
   "api_version": "v1",
-  "generated_at": "2026-12-03T03:16:07.989595Z",
+  "generated_at": "2026-12-05T03:15:00.420279Z",
   "files": [
     {
       "name": "pflanzenschutz.sqlite.br",
       "url": "https://abbas-hoseiny.github.io/pflanzenschutz-db/pflanzenschutz.sqlite.br",
-      "size": 6892953,
-      "sha256": "e3594b4343b4dc57052522b3a92fce3f038bfaa035d7ebad9617682da7894f1f",
+      "size": 6892442,
+      "sha256": "2667f93a3b5190347e2ccdd3907c529242c5d028cfedd9ea9492df7f1fff20bd",
       "encoding": "brotli",
       "type": "sqlite"
     },
     {
       "name": "pflanzenschutz.sqlite.zip",
       "url": "https://abbas-hoseiny.github.io/pflanzenschutz-db/pflanzenschutz.sqlite.zip",
-      "size": 12708646,
-      "sha256": "cba52f2c7bafdc4c5bd94b6ae438667111a8a388253d3a75672912428494c668",
+      "size": 12708643,
+      "sha256": "a68c0358256ed4ab69389cd67858185537599098d2f53a0f289ae59e74817217",
       "encoding": "zip",
       "type": "sqlite"
     }
@@ -35,9 +35,9 @@
     "bvl_mittel_enrichments": 59
   },
   "build": {
-    "start_time": "2026-12-03T03:10:31.435267Z",
-    "end_time": "2026-12-03T03:16:07.989546Z",
-    "duration_seconds": 336.554279,
+    "start_time": "2026-12-05T03:07:48.492724Z",
+    "end_time": "2026-12-05T03:15:00.420192Z",
+    "duration_seconds": 431.927468,
     "python_version": "3.11.18",
     "runner": "github-actions"
   }
